@@ -1,0 +1,15 @@
+resources:
+  pipelines:
+    pipeline_dlt_endtoend:
+      name: DLT_ENDTOEND
+      libraries:
+        - glob:
+            include: ../../src/DLT_ENDTOEND/transformations/**
+      schema: gold
+      continuous: false
+      development: false
+      photon: true
+      channel: CURRENT
+      catalog: databricksansh
+      serverless: true
+      root_path: ../../src/DLT_ENDTOEND
