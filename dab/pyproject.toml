@@ -1,0 +1,28 @@
+[project]
+name = "dab"
+version = "0.0.1"
+authors = [{ name = "vishaljuneja198@gmail.com" }]
+requires-python = ">=3.10,<=3.13"
+dependencies = [
+   
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "databricks-dlt",
+    "databricks-connect>=15.4,<15.5",
+]
+
+[project.scripts]
+main = "dab.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.black]
+line-length = 125
+
+[tool.hatch.build.targets.wheel]
+packages=["src"]
